@@ -1,0 +1,46 @@
+{
+    "name": "survos/voicestudio-bundle",
+    "type": "symfony-bundle",
+    "description": "Symfony connections and HTTP caching for the VoiceStudio client",
+    "license": "MIT",
+    "keywords": [
+        "voicestudio",
+        "tts",
+        "whisper",
+        "ovsvoice"
+    ],
+    "require": {
+        "php": "^8.5",
+        "survos/kit-bundle": "^2.47",
+        "survos/voicestudio-php": "^2.0",
+        "symfony/cache": "^8.1",
+        "symfony/config": "^8.1",
+        "symfony/dependency-injection": "^8.1",
+        "symfony/http-client": "^8.1",
+        "symfony/http-kernel": "^8.1"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^12.0 || ^13.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Survos\\VoiceStudioBundle\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Survos\\VoiceStudioBundle\\Tests\\": "tests/"
+        }
+    },
+    "extra": {
+        "symfony": {
+            "bundle": "Survos\\VoiceStudioBundle\\SurvosVoiceStudioBundle"
+        }
+    },
+    "config": {
+        "allow-plugins": {
+            "php-http/discovery": false
+        },
+        "sort-packages": true
+    }
+}
